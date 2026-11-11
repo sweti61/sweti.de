@@ -9,6 +9,26 @@ Hier finden Sie neue Beiträge, Veranstaltungen und Informationen zu meiner Arbe
 
 {{< news-card
   category="blog"
+  date="2026-11-17"
+  title="Wenn die Übergabe geregelt ist, aber das Gespräch nicht"
+>}}
+Der Übergabevertrag ist unterzeichnet - doch in vielen landwirtschaftlichen Familien beginnen danach erst die eigentlichen Spannungen. Was Mediation in dieser Situation leisten kann und wann sie sinnvoll ist.
+
+[Ganzen Artikel lesen](https://mediator.sweti.de/post/wenn-die-uebergabe-geregelt-ist-aber-das-gespraech-nicht/)
+{{< /news-card >}}
+
+{{< news-card
+  category="blog"
+  date="2026-10-28"
+  title="Ein Gespräch, das nur mir gehört"
+>}}
+Wenn vieles gleichzeitig in Bewegung ist und ein gemeinsames Gespräch noch nicht möglich scheint – was ein ruhiges Einzelgespräch leisten kann und für wen es sinnvoll ist.
+
+[Ganzen Artikel lesen](https://mediator.sweti.de/post/ein-gespraeach-das-nur-mir-gehoert/)
+{{< /news-card >}}
+
+{{< news-card
+  category="blog"
   date="2026-10-14"
   title="Zwischenräume: wo Wandel wirklich passiert"
 >}}
