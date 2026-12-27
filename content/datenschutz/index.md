@@ -2,7 +2,7 @@
 title: 'Datenschutzerklärung – sweti.de'
 description: 'Datenschutzerklärung der Website sweti.de: welche Daten verarbeitet werden und welche Rechte Sie haben.'
 date: 2025-04-29
-lastmod: 2026-10-26
+lastmod: 2026-12-27
 
 private: true
 
@@ -18,7 +18,7 @@ Dr. Swetoslaw Beltschew
 Bünaustraße 52  
 01159 Dresden  
 E-Mail: mediator@sweti.de  
-Telefon: [+ 49 163 803 5634](tel:+491638035634)   
+Telefon: [+49 163 803 5634](tel:+491638035634)
 
 Einen Datenschutzbeauftragten habe ich nicht bestellt, weil dafür keine gesetzliche Pflicht besteht. Fragen zum Datenschutz richten Sie bitte direkt an mich.
 
@@ -109,9 +109,15 @@ Wenn Sie mir eine E-Mail schreiben oder mich anrufen, verarbeite ich Ihre Angabe
 
 Inhalte aus Mediationen, Beratungen und Coachings unterliegen zusätzlich meiner Verschwiegenheitspflicht nach § 4 Mediationsgesetz.
 
-## 12. Terminbuchung über Calendly
+## 12. Terminbuchung über Calendly und Gespräche per Zoom
 
 Für die Vereinbarung eines Orientierungsgesprächs verlinke ich auf meine Buchungsseite bei Calendly (Calendly LLC, USA). Calendly ist auf dieser Website nicht eingebettet. Eine Verbindung zu Calendly entsteht erst, wenn Sie den Link anklicken. Die Daten, die Sie bei der Buchung angeben, verarbeitet Calendly in meinem Auftrag, um den Termin zu organisieren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Informationen zur Datenverarbeitung durch Calendly finden Sie unter https://calendly.com/privacy
+
+**Gespräche per Zoom:** Orientierungsgespräche, Einzelgespräche und Mediationen führe ich auf Wunsch per Zoom. Anbieter ist die Zoom Communications, Inc., USA. Zoom ist auf dieser Website nicht eingebettet. Eine Verbindung entsteht erst, wenn Sie den Link zum Gespräch öffnen. Dabei werden Ihr angezeigter Name, gegebenenfalls Ihre E-Mail-Adresse, Ihre IP-Adresse, technische Verbindungsdaten sowie Bild und Ton verarbeitet. Ich zeichne die Gespräche nicht auf.
+
+Zoom verarbeitet diese Daten in meinem Auftrag. Eine Übermittlung in die USA ist möglich. Zoom nimmt nach eigenen Angaben am EU-US Data Privacy Framework teil (Art. 45 DSGVO). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit das Gespräch der Anbahnung oder Durchführung unserer Zusammenarbeit dient. Informationen von Zoom zum Datenschutz finden Sie unter https://www.zoom.com/en/trust/gdpr/
+
+Wenn Sie Zoom nicht nutzen möchten, können wir uns in Dresden treffen oder telefonieren.
 
 ## 13. Links zu sozialen Netzwerken
 
@@ -142,4 +148,4 @@ Ich treffe keine Entscheidungen, die ausschließlich auf einer automatisierten V
 
 Ich passe diese Datenschutzerklärung an, wenn sich die eingesetzten Dienste oder die rechtlichen Vorgaben ändern.
 
-Stand: Oktober 2026
+Stand: Dezember 2026
