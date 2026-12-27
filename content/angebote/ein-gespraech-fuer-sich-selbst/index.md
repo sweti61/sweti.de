@@ -1,6 +1,6 @@
 ---
 title: "Ein Gespräch nur für sich selbst"
-description: "Einzelgespräche für mehr Klarheit in Zeiten der Veränderung, etwa bei Ruhestand, beruflicher Neuorientierung oder veränderten Rollen in der Familie."
+description: "Einzelgespräche für mehr Klarheit bei Ruhestand, beruflicher Neuorientierung oder veränderten Rollen in der Familie. In Dresden oder online per Zoom."
 summary: "Wenn vieles gleichzeitig in Bewegung ist, hilft ein ruhiges Einzelgespräch, wieder klarer zu sehen, was für Sie wirklich stimmt."
 date: 2026-08-23
 tags:
@@ -46,6 +46,8 @@ Am Ende steht oft eine einfache, aber wichtige Veränderung: mehr Klarheit darü
 ## So kann das Gespräch ablaufen
 
 Am Anfang steht ein kostenfreies erstes Gespräch von etwa dreißig bis fünfundvierzig Minuten. Danach folgen, je nach Anliegen, ein bis fünf Sitzungen von jeweils etwa sechzig bis neunzig Minuten. Dieses Format kann für sich allein stehen. Es kann aber auch eine gute Vorbereitung sein, wenn sich später zeigt, dass ein gemeinsames Gespräch mit anderen sinnvoll wäre.
+
+Wir sprechen in Dresden oder per Zoom miteinander. Bei mehreren Sitzungen können Sie auch wechseln, zum Beispiel für das erste Gespräch nach Dresden kommen und die weiteren von zu Hause aus führen. Planen Sie nach einem Gespräch per Zoom etwas Zeit für sich ein, bevor der Alltag weitergeht. [Mehr zur Online-Mediation]({{< relref "online-mediation" >}})
 
 ## Was dieses Angebot nicht ist
 

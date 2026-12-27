@@ -1,6 +1,6 @@
 ---
 title: "Pflege und Alter in der Familie besprechen"
-description: "Mediation bei Pflege- und Generationenkonflikten in Dresden, auch als Elder-Mediation. Die Stimme der älteren Person steht im Mittelpunkt."
+description: "Mediation bei Pflege- und Generationenkonflikten in Dresden und online, auch als Elder-Mediation. Die Stimme der älteren Person steht im Mittelpunkt."
 summary: "Wenn sich Rollen in der Familie durch Pflege oder Alter verändern, hilft ein moderiertes Gespräch, Verantwortung fair zu verteilen und die ältere Generation zu hören."
 date: 2026-08-23
 tags:
@@ -30,7 +30,7 @@ Solche Veränderungen betreffen selten nur eine Person. Sie betreffen die ganze 
 
 Häufig geht es darum, wer die Pflege eines Elternteils übernimmt und wie diese Aufgabe zwischen Geschwistern verteilt wird. Wer wohnt in der Nähe und übernimmt viel, wer lebt weiter weg und meldet sich seltener. Solche Fragen können still über Jahre schwelen, bis sie plötzlich zum offenen Streit werden.
 
-Manchmal geht es um eine Entscheidung, die schon lange im Raum steht, aber nie richtig besprochen wurde. Soll die Mutter weiter zuhause wohnen oder in eine Einrichtung ziehen. Soll man zusammenziehen. Wie soll ein Testament aussehen, oder soll ein bestehendes verändert werden. Wenn zusätzlich ein Hof oder ein Familienbetrieb übergeben werden soll, hilft dabei das eigene Angebot Wenn zusätzlich ein Hof oder ein Familienbetrieb übergeben werden soll, hilft dabei das eigene Angebot [Hof- und Betriebsnachfolge in der Familie klären]({{< relref "hof-und-betriebsnachfolge" >}}).
+Manchmal geht es um eine Entscheidung, die schon lange im Raum steht, aber nie richtig besprochen wurde. Soll die Mutter weiter zuhause wohnen oder in eine Einrichtung ziehen. Soll man zusammenziehen. Wie soll ein Testament aussehen, oder soll ein bestehendes verändert werden. Wenn zusätzlich ein Hof oder ein Familienbetrieb übergeben werden soll, hilft dabei das eigene Angebot [Hof- und Betriebsnachfolge in der Familie klären]({{< relref "hof-und-betriebsnachfolge" >}}).
 
 Solange niemand darüber spricht, scheint oft Ruhe zu herrschen. Tatsächlich wächst darunter aber häufig eine stille Anspannung, die irgendwann aufbricht.
 
@@ -49,6 +49,8 @@ Ich moderiere die Gespräche zwischen den Beteiligten. Ich bewerte keine Rechtsa
 ## So kann ein Gespräch ablaufen
 
 Am Anfang steht ein kostenfreies erstes Gespräch von etwa dreißig bis fünfundvierzig Minuten. Darin klären wir, worum es konkret geht, wer beteiligt sein sollte und welcher Rahmen passt. Danach folgen meist ein bis vier gemeinsame Sitzungen von jeweils etwa neunzig bis hundertzwanzig Minuten, je nachdem, wie festgefahren die Situation bereits ist. Am Ende halten wir das gemeinsam Erarbeitete schriftlich fest. Bei Erb- oder Vermögensfragen kann anschließend eine notarielle Beurkundung sinnvoll sein.
+
+Wohnen nicht alle in der Nähe, können Angehörige per Zoom teilnehmen, während ich mit der älteren Person in Dresden oder bei ihr zu Hause zusammensitze. Auch ein Gespräch ganz per Zoom ist möglich. So reden alle mit, bevor etwas entschieden wird. [Mehr zur Online-Mediation]({{< relref "online-mediation" >}})
 
 ## Aus meiner Praxis
 

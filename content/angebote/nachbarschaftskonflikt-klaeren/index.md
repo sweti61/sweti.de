@@ -1,6 +1,6 @@
 ---
 title: "Nachbarschaftskonflikt klären"
-description: "Mediation bei Streit mit dem Nachbarn in Dresden. Bei Lärm, Grundstücksgrenzen, Gemeinschaftsflächen oder Parkplatzstreit, ohne Gericht."
+description: "Mediation bei Streit mit dem Nachbarn in Dresden und online. Bei Lärm, Grundstücksgrenzen, Gemeinschaftsflächen oder Parkplatzstreit, ohne Gericht."
 summary: "Wenn der Ärger mit dem Nachbarn den Alltag belastet, hilft ein moderiertes Gespräch, wieder in Ruhe nebeneinander zu leben."
 date: 2026-08-24
 slug: "nachbarschaftskonflikt-klaeren"
@@ -42,11 +42,13 @@ Ein moderiertes Gespräch schafft einen Rahmen, in dem beide Seiten gehört werd
 
 Am Anfang steht ein kostenfreies Orientierungsgespräch von etwa dreißig bis fünfundvierzig Minuten. Darin schildern Sie Ihre Situation, und ich erkläre, was ein moderiertes Gespräch leisten kann und wo die Grenzen liegen. Falls hilfreich, führe ich zunächst Einzelgespräche mit beiden Seiten, um beide Perspektiven zu verstehen. Danach folgen meist ein bis drei gemeinsame Sitzungen von jeweils etwa neunzig Minuten, Nachbarschaftskonflikte lassen sich oft schneller klären als Familienkonflikte. Am Ende halten wir das Ergebnis schriftlich fest, als Vereinbarung, die beide Seiten unterschreiben und die im Alltag funktioniert. Die Kosten teilen sich in der Regel beide Nachbarn, das unterstreicht die gemeinsame Verantwortung für den Prozess.
 
+Wohnen beide Seiten in Dresden oder in der Nähe, ist ein persönliches Treffen meist der bessere Weg. Leben Sie weiter entfernt, begleite ich Sie per Zoom. Auch wer nicht selbst dort wohnt, etwa eine Vermieterin oder ein Miteigentümer, kann auf diese Weise teilnehmen. [Mehr zur Online-Mediation]({{< relref "online-mediation" >}})
+
 ## Was dieses Angebot nicht ist
 
 Ein moderiertes Gespräch funktioniert nur freiwillig und setzt voraus, dass beide Seiten grundsätzlich bereit sind, miteinander zu sprechen. Bei akuter Gewalt oder strafrechtlich relevantem Verhalten ist dieses Angebot nicht der richtige Weg, in solchen Fällen verweise ich gerne an die passende Stelle weiter.
 
 ## Erster Schritt
 
-Wenn der Ärger mit dem Nachbarn Ihren Alltag belastet, muss nicht gleich beide Seiten dieselbe Sicht auf die Dinge haben. Oft reicht es, wenn eine Seite den ersten Schritt macht.
+Wenn der Ärger mit dem Nachbarn Ihren Alltag belastet, müssen nicht gleich beide Seiten dieselbe Sicht auf die Dinge haben. Oft reicht es, wenn eine Seite den ersten Schritt macht.
 

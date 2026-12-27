@@ -8,6 +8,27 @@ lastmod: 2026-10-14
 Hier finden Sie neue Beiträge, Veranstaltungen und Informationen zu meiner Arbeit. Das Neueste steht oben.
 
 {{< news-card
+  category="info"
+  date="2026-12-27"
+  title="Mediation jetzt auch online per Zoom"
+>}}
+
+Ab sofort begleite ich alle Gespräche auch per Zoom, in Deutschland, Österreich und der Schweiz. Das hilft vor allem Familien, deren Mitglieder weit auseinander wohnen. Einige können in Dresden sitzen, während andere am Bildschirm dabei sind. [Mehr zur Online-Mediation]({{< relref "online-mediation" >}})
+
+{{< /news-card >}}
+
+{{< news-card
+  category="blog"
+  date="2026-12-01"
+  title="Wenn das gemeinsame Gespräch noch nicht möglich ist"
+>}}
+Was tun, wenn man bereit wäre zu reden - aber die andere Seite (noch) nicht? Dieser Artikel beschreibt, was in dieser Warteposition möglich ist und wie ein Einzelgespräch dabei helfen kann.
+
+[Ganzen Artikel lesen](https://mediator.sweti.de/post/wenn-das-gemeinsame-gespraech-noch-nicht-moeglich-ist/)
+{{< /news-card >}}
+
+
+{{< news-card
   category="blog"
   date="2026-11-17"
   title="Wenn die Übergabe geregelt ist, aber das Gespräch nicht"

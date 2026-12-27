@@ -1,13 +1,13 @@
 ---
 title: "Wenn Gespräche festgefahren sind: Konfliktbegleitung in Dresden"
-description: "Konfliktbegleitung und Mediation in Dresden. Kostenfreies Orientierungsgespräch, wenn es in der Familie, bei Pflege, Erbe, Hofübergabe oder mit Nachbarn nicht mehr weitergeht."
+description: "Konfliktbegleitung und Mediation in Dresden und online per Zoom. Bei festgefahrenen Gesprächen über Familie, Pflege, Erbe, Hof oder Nachbarschaft."
 ---
 
 *Sie müssen noch nicht wissen, wie es weitergeht.*
 
-Das klären wir gemeinsam in einem kostenfreien Orientierungsgespräch.
+Das klären wir gemeinsam in einem kostenfreien Orientierungsgespräch. Danach begleite ich Sie vor Ort in Dresden oder online per Zoom.
 
-[Orientierungsgespräch vereinbaren](https://calendly.com/mediator-sweti) · [Wie das abläuft](#situation)
+[Orientierungsgespräch vereinbaren](https://calendly.com/mediator-sweti?utm_source=website&utm_medium=referral&utm_campaign=sweti.de) · [Wie das abläuft](#situation)
 
 
 {{< card-grid >}}
@@ -39,6 +39,12 @@ Im Orientierungsgespräch schauen wir gemeinsam auf Ihre Situation. Das kostet n
 Danach entscheiden Sie, wie es weitergeht: mit einem Gespräch nur für Sie, einem begleiteten Gespräch oder einer Mediation.
 {{< /panel >}}
 
+**Wenn nicht alle in Dresden wohnen**
+
+Geschwister leben oft in verschiedenen Städten, manchmal auch in verschiedenen Ländern. Deshalb begleite ich Gespräche auch per Zoom, in Deutschland, Österreich und der Schweiz. Einige können in Dresden sitzen, während andere am Bildschirm dabei sind. [So funktioniert die Online-Mediation]({{< relref "online-mediation" >}})
+
+
+
 {{< card 
 	title="Angebot 2026/2027" 
     accent="orange"
@@ -52,11 +58,11 @@ Im Aufbau meiner Praxis begleite ich 2026 und 2027 einige Familien und Nachbarsc
 
 **Möchten Sie einfach einmal darüber sprechen?**
 
-Telefonisch oder online, kostenfrei und unverbindlich.
+Telefonisch oder per Zoom, kostenfrei und unverbindlich.
 
 {{< cta
   text="Orientierungsgespräch vereinbaren"
   accent="blue"
 >}}
-Oder schreiben Sie mir: [mediator@sweti.de](mailto:mediator@sweti.de) · Telefon [0163 803 5634](tel:+491638035634)
+Oder schreiben Sie mir: [mediator@sweti.de](mailto:mediator@sweti.de) · Telefon [+49 163 803 5634](tel:+491638035634)
 {{< /cta >}}

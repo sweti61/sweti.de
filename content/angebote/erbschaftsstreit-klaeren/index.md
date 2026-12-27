@@ -1,6 +1,6 @@
 ---
 title: "Erbschaftsstreit klären"
-description: "Mediation bei Erbschaftskonflikten in Dresden. Wenn Geschwister sich nach dem Tod der Eltern über das Erbe streiten, hilft ein moderiertes Gespräch weiter."
+description: "Mediation bei Erbschaftskonflikten in Dresden und online. Wenn Geschwister sich nach dem Tod der Eltern streiten, hilft ein moderiertes Gespräch weiter."
 summary: "Wenn Geschwister sich über den Nachlass streiten, hilft ein moderiertes Gespräch, gemeinsam eine Lösung zu finden, ohne dass die Familie darüber zerbricht."
 date: 2026-08-23
 slug: "erbschaftsstreit-klaeren"
@@ -42,6 +42,8 @@ Ein moderiertes Gespräch funktioniert anders. Alle Beteiligten sprechen direkt 
 ## So kann ein Gespräch ablaufen
 
 Am Anfang steht ein kostenfreies erstes Gespräch von etwa dreißig bis fünfundvierzig Minuten. Darin klären wir Ihre Situation und ich erkläre, was eine Mediation leisten kann und was nicht. Wenn eine direkte Begegnung noch nicht möglich ist, führe ich zunächst Einzelgespräche, um die einzelnen Positionen zu verstehen und Vertrauen aufzubauen. Danach folgen gemeinsame Sitzungen, meist zwei bis vier, mit etwa neunzig bis hundertzwanzig Minuten Dauer. Alle Beteiligten kommen zu Wort, und ich sorge dafür, dass niemand das Gespräch dominiert. Am Ende wird das gemeinsam Erarbeitete schriftlich festgehalten.
+
+Wohnen die Geschwister weit auseinander, sind Einzelgespräche und gemeinsame Sitzungen auch per Zoom möglich. Einige können in Dresden zusammensitzen, während andere am Bildschirm dabei sind. So muss niemand für jedes Gespräch quer durchs Land fahren. [Mehr zur Online-Mediation]({{< relref "online-mediation" >}})
 
 ## Aus meiner Praxis
 

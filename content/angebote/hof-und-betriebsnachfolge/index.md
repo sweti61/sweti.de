@@ -1,6 +1,6 @@
 ---
 title: "Hof- und Betriebsnachfolge in der Familie klären"
-description: "Mediation bei der Übergabe eines Hofs oder Familienbetriebs in Sachsen. Klärende Gespräche für die Familie, wenn Übergabe und Zukunft zum Konflikt werden."
+description: "Mediation bei der Übergabe eines Hofs oder Familienbetriebs, in Sachsen und online. Klärende Gespräche, wenn Übergabe und Zukunft zum Konflikt werden."
 summary: "Wenn die Übergabe eines Hofs oder Familienbetriebs ansteht und Gespräche in der Familie immer wieder ins Stocken geraten."
 date: 2026-08-23
 slug: "hof-und-betriebsnachfolge"
@@ -55,7 +55,7 @@ Viele Jahre habe ich beruflich in der sächsischen Landwirtschaftsverwaltung gea
 
 Ein erstes Gespräch ist immer kostenfrei und dauert etwa dreißig bis fünfundvierzig Minuten, telefonisch oder online. Darin schauen wir gemeinsam, ob eine Mediation für Ihre Situation der richtige Weg ist. Wenn es passt, folgen meist zwei bis vier gemeinsame Sitzungen mit allen Beteiligten, entweder in Dresden, bei Ihnen vor Ort oder online, je nachdem, was für die Familie am besten passt. Auf Wunsch bereite ich einzelne Gespräche vorab vor, damit sich jede und jeder in Ruhe sortieren kann, bevor das gemeinsame Gespräch beginnt.
 
-Ich arbeite vor allem in Dresden und im sächsischen Umland, insbesondere in Richtung Mittelsachsen, Sächsische Schweiz und Osterzgebirge, Bautzen und Meißen.
+Vor Ort arbeite ich in Dresden und im sächsischen Umland, insbesondere in Richtung Mittelsachsen, Sächsische Schweiz und Osterzgebirge, Bautzen und Meißen. Per Zoom begleite ich Familien in ganz Deutschland, in Österreich und in der Schweiz. Beides lässt sich verbinden: Geschwister, die längst weggezogen sind, können zugeschaltet sein, während die anderen mit mir am Tisch sitzen. [Mehr zur Online-Mediation]({{< relref "online-mediation" >}})
 
 ## Erster Schritt
 

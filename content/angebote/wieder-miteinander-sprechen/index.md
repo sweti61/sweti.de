@@ -1,8 +1,9 @@
 ---
 title: "Wieder miteinander sprechen können"
-description: "Moderierte Gespräche bei Konflikten zwischen Paaren, Eltern und Kindern, Geschwistern oder engen Freundschaften. Strukturiert und einfühlsam zugleich."
+description: "Moderierte Gespräche bei Konflikten zwischen Paaren, Eltern und Kindern, Geschwistern oder engen Freunden. In Dresden und online per Zoom."
 summary: "Wenn eine wichtige Beziehung ins Stocken geraten ist, hilft ein geschützter, moderierter Gesprächsraum, um wieder miteinander sprechen zu können."
 date: 2026-08-23
+lastmod: 2026-12-25
 
 slug: "wieder-miteinander-sprechen"
 
@@ -33,6 +34,12 @@ Dieses Angebot richtet sich an Paare, an Eltern und ihre erwachsenen Kinder, an 
 
 Es geht dabei nicht darum, wer recht hat. Es geht darum, wieder sprechen zu können, ganz gleich, wohin das am Ende führt.
 
+## Wenn eine Trennung im Raum steht
+
+Nach vielen gemeinsamen Jahren berührt eine Trennung selten nur das Paar. Es geht zugleich um das Haus, die Altersvorsorge, die erwachsenen Kinder und manchmal um die Pflege der eigenen Eltern. Ein begleitetes Gespräch kann helfen, diese Themen auseinanderzuhalten und nacheinander zu besprechen.
+
+Sie können auch kommen, wenn noch nichts entschieden ist. Ob Sie zusammenbleiben oder sich trennen, bleibt Ihre Entscheidung. Wie ich Paare in dieser Situation begleite, lesen Sie ausführlich unter [Trennung nach langer Partnerschaft](https://mediator.sweti.de/angebote/trennung-nach-langer-partnerschaft/).
+
 ## Was ich anbiete
 
 Ich halte einen geschützten Rahmen, in dem beide Seiten ohne Unterbrechung sprechen, zuhören und sich zeigen dürfen. Neutral und auf keiner Seite stehend, klar geführt, ohne Schuldzuweisungen und ohne Bewertung.
@@ -45,13 +52,14 @@ Viele Menschen berichten von einer spürbaren Entlastung, einfach weil sie endli
 
 ## So kann das Gespräch ablaufen
 
-Am Anfang steht ein kurzes, kostenfreies Vorgespräch zur Orientierung. Danach folgen meist ein bis drei moderierte Gespräche von jeweils etwa neunzig bis hundertzwanzig Minuten. Die Gesprächsführung ist systemisch, neutral und ohne feste Vorgaben, es gibt also Raum für das, was in Ihrer Situation tatsächlich auftaucht. Dieses Format eignet sich für Konflikte, die noch nicht extrem verhärtet sind, also für Situationen, in denen grundsätzlich noch die Bereitschaft besteht, einander zuzuhören.
+Am Anfang steht ein kurzes, kostenfreies Orientierungsgespräch. Danach folgen meist ein bis drei moderierte Gespräche von jeweils etwa neunzig bis hundertzwanzig Minuten. Die Gesprächsführung ist systemisch, neutral und ohne feste Vorgaben, es gibt also Raum für das, was in Ihrer Situation tatsächlich auftaucht. Dieses Format eignet sich für Konflikte, die noch nicht extrem verhärtet sind, also für Situationen, in denen grundsätzlich noch die Bereitschaft besteht, einander zuzuhören.
+
+Wir können uns in Dresden treffen oder per Zoom. Nach langer Funkstille ist der Bildschirm für manche ein leichterer Anfang, weil jeder in der eigenen Umgebung bleibt. Es kann auch eine Person in Dresden sein und die andere zugeschaltet. [Mehr zur Online-Mediation]({{< relref "online-mediation" >}})
 
 ## Was dieses Angebot nicht ist
 
-Auch hier gilt, dass ich auf keiner Seite stehe und niemanden bewerte. Dieses Gespräch ersetzt keine Therapie und keine Rechtsberatung. Bei sehr tief eskalierten Konflikten oder wenn eine Seite überhaupt nicht sprechbereit ist, kann zunächst ein Einzelgespräch sinnvoller sein, um die eigene Situation erst einmal für sich zu klären.
+Auch hier gilt, dass ich auf keiner Seite stehe und niemanden bewerte. Dieses Gespräch ersetzt keine Therapie und keine Rechtsberatung. Es ist auch keine Paartherapie und keine Paarberatung. Bei sehr tief eskalierten Konflikten oder wenn eine Seite überhaupt nicht sprechbereit ist, kann zunächst ein Einzelgespräch sinnvoller sein, um die eigene Situation erst einmal für sich zu klären. Bei Gewalt oder Bedrohung ist ein gemeinsames Gespräch nicht der richtige Weg, weder vor Ort noch online. Ich helfe Ihnen dann, eine passende Stelle zu finden.
 
 ## Erster Schritt
 
-Manche Gespräche lassen sich nicht allein führen. Wenn Sie merken, dass zwischen Ihnen und einem wichtigen Menschen etwas ins Stocken geraten ist, kann ein erstes, unverbindliches Gespräch der Anfang sein.
-
+Manche Gespräche lassen sich nicht allein führen. Wenn Sie merken, dass zwischen Ihnen und einem wichtigen Menschen etwas ins Stocken geraten ist, kann ein kostenfreies, unverbindliches Orientierungsgespräch der Anfang sein.

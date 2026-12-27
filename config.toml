@@ -12,7 +12,7 @@ enableRobotsTXT = true
   description = "Mediation und Konfliktklärung für Privatpersonen."
   googleMapsApiKey = "AIzaSyB-ExsHpwFOby3DWnnHx_0dE-V-u3M-HOE"
   defaultSocialImage = "images/og-default.jpg"
-  calendlyURL = "https://calendly.com/mediator-sweti"
+  calendlyURL = "https://calendly.com/mediator-sweti?utm_source=website&utm_medium=referral&utm_campaign=sweti.de"
   gtmID = "GTM-TLTC62FD"
 
 [[menu.main]]
@@ -75,3 +75,15 @@ enableRobotsTXT = true
 [[params.business.areaServed]]
   type = "State"
   name = "Sachsen"
+  
+[[params.business.areaServed]]
+  type = "Country"
+  name = "Deutschland"
+
+[[params.business.areaServed]]
+  type = "Country"
+  name = "Österreich"
+
+[[params.business.areaServed]]
+  type = "Country"
+  name = "Schweiz"

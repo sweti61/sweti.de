@@ -1,6 +1,6 @@
 ---
 title: "Konfliktklärung vorbereiten"
-description: "Ein ruhiges Einzelgespräch, um einen Konflikt zu verstehen, wenn ein gemeinsames Gespräch noch nicht möglich ist."
+description: "Ein ruhiges Einzelgespräch, um einen Konflikt zu verstehen, wenn ein gemeinsames Gespräch noch nicht möglich ist. In Dresden oder online per Zoom."
 summary: "Wenn ein gemeinsames Gespräch noch nicht möglich ist, hilft ein strukturiertes Einzelgespräch, die eigene Situation zu klären."
 date: 2026-08-23
 slug: "konfliktklaerung-vorbereiten"
@@ -47,6 +47,8 @@ Wenn sich später zeigt, dass mehrere Beteiligte direkt miteinander reden möcht
 ## So kann das Gespräch ablaufen
 
 Am Anfang steht ein kostenfreies erstes Gespräch von etwa dreißig bis fünfundvierzig Minuten, telefonisch oder online. Danach folgen meist ein bis zwei ausführliche Einzelgespräche von jeweils etwa sechzig bis neunzig Minuten. Am Ende steht für Sie eine klarere Sicht auf Ihre Situation und auf mögliche nächste Schritte, egal ob diese in eine Mediation, ein Coaching oder erstmal einfach in Ruhe führen.
+
+Die Einzelgespräche führen wir in Dresden oder per Zoom. Für Zoom brauchen Sie einen ruhigen Raum, in dem niemand mithört. Wenn Sie mit der Person zusammenwohnen, um die es geht, suchen Sie sich dafür am besten einen Ort außerhalb der Wohnung oder kommen zu mir nach Dresden. [Mehr zur Online-Mediation]({{< relref "online-mediation" >}})
 
 ## Erster Schritt
 
